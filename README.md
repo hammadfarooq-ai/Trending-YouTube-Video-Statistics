@@ -161,7 +161,7 @@ You can customize the analysis by:
 
 This project is for educational and analysis purposes.
 
-## 👤 Author
+## 👤 Hammad Farooq
 
 Created for analyzing YouTube trending video statistics.
 
